@@ -35,4 +35,4 @@ jupyter notebook
 
 ## Context
 
-These notebooks are based on the practical sessions of the course *Statistical Learning and Data Analysis* (M1, Université Paris 8), rewritten in English with full derivations and numerical checks.
+These notebooks are based on the practical sessions of the course *Statistical Learning and Data Analysis* (M1, Université Paris 8).
