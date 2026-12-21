@@ -1,1 +1,1 @@
-# Practicals-in-Probability
+stochastic-simulation
