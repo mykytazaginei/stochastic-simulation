@@ -8,11 +8,11 @@ Each notebook gives the derivations step by step, then checks them numerically w
 
 | # | Notebook | Topics |
 |---|----------|--------|
-| 1 | [Random variable generation](01_random_variable_generation.ipynb) | Inverse transform method, Box-Muller method, uniform, exponential and normal distributions |
-| 2 | [Acceptance-rejection method](02_acceptance_rejection.ipynb) | Simulating distributions that cannot be inverted, choice of the envelope, acceptance rate |
-| 3 | [Simulated annealing](03_simulated_annealing.ipynb) | Stochastic optimization, comparison with gradient descent, escaping local minima |
-| 4 | [M/M/1 queue](04_mm1_queue.ipynb) | Exponential distribution, memoryless property, Poisson process, Erlang distribution, queue simulation and stability |
-| 5 | [Monte Carlo integration](05_monte_carlo_integration.ipynb) | Estimating π, Hit or Miss and Sample Mean methods, confidence intervals, importance sampling, stratified sampling |
+| 1 | Random variable generation | Inverse transform method, Box-Muller method, uniform, exponential and normal distributions |
+| 2 | Acceptance-rejection method | Simulating distributions that cannot be inverted, choice of the envelope, acceptance rate |
+| 3 | Simulated annealing | Stochastic optimization, comparison with gradient descent, escaping local minima |
+| 4 | M/M/1 queue | Exponential distribution, memoryless property, Poisson process, Erlang distribution, queue simulation and stability |
+| 5 | Monte Carlo integration | Estimating π, Hit or Miss and Sample Mean methods, confidence intervals, importance sampling, stratified sampling |
 
 ## Requirements
 
